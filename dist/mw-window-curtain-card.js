@@ -1025,7 +1025,7 @@
           <circle class="sun" cx="0" cy="0" r="13"/>
           <g class="moon"><circle class="moonDisc" cx="0" cy="0" r="10"/><circle class="moonCut" cx="4.5" cy="-3" r="9"/></g>
         </g>
-        <g class="stars">${STARS}</g>
+        <g class="stars ${c.twinkle || c.stars_twinkle ? 'stars-twinkle' : ''}">${STARS}</g>
         <g class="skyline">${skylinePath(c.scenery_skyline)}</g>` : "";
 
       const acc = (c.accessories || []).map((a, i) => this._accessory(a, i)).join("");
@@ -1260,7 +1260,8 @@ ${c.hover_glow && bs !== "none" ? `
 .moonDisc{fill:#f2f0e4;filter:drop-shadow(0 0 8px rgba(226,232,255,.8));}
 .moonCut{fill:var(--sky-a);}
 .stars{opacity:var(--night);transition:opacity 900ms ease;}
-.star{fill:#fff;animation:tw 3.4s ease-in-out infinite alternate;}
+.star{fill:#fff;}
+.stars-twinkle .star{animation:tw 3.4s ease-in-out infinite alternate;}
 @keyframes tw{from{opacity:.18;}to{opacity:1;}}
 
 .land{fill:rgba(18,26,22,calc(.55 + var(--night)*.35));}
