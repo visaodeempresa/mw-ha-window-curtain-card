@@ -2703,7 +2703,7 @@ ${c.hover_glow && bs !== "none" ? `
     documentationURL: "https://github.com/visaodeempresa/mw-ha-window-curtain-card",
   });
 
-  console.info("%c MW-WINDOW-CURTAIN-CARD %c 0.6.0 ",
+  console.info("%c MW-WINDOW-CURTAIN-CARD %c 0.6.1 ",
     "background:#1a1a1a;color:#fdfaf3;font-weight:700;",
     "background:#7ec8f2;color:#1a1a1a;font-weight:700;");
 
